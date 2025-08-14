@@ -1,0 +1,19 @@
+<form method="POST" th:action="@{/}" th:object="${staff}">
+    <p th:errors= "*{name}"></p>
+    <label>Staff Name
+        <input type="text" th:field="*{name}" name="staffName">
+    </label>
+    <br><br>
+    <p th:errors= "*{staffTitle}"></p>
+    <label>Staff Title
+        <input type="text" th:field="*{staffTitle}" name="staffTitle">
+    </label>
+    <br><br>
+    <label>Staff Salary
+        <input type="text" th:field="*{staffSalary}" name="staffSalary">
+    </label>
+    <br><br>
+    <input type="hidden" th:field="*{id}">
+    <input type="submit"
+           value="Submit">
+</form>

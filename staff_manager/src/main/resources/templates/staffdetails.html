@@ -1,0 +1,13 @@
+<table border="1" width="100%">
+    <tr>
+        <th>Name</th>
+        <th>Description</th>
+        <th>Salary</th>
+    </tr>
+    <tr th:each="staff: ${allStaff}">
+        <td th:text="${staff.name}"></td>
+        <td th:text="${staff.staffTitle}"></td>
+        <td th:text="${staff.staffSalary}"></td>
+        <td><a th:href="@{/(id=${staff.id})}">Update</a></td>
+    </tr>
+</table>
